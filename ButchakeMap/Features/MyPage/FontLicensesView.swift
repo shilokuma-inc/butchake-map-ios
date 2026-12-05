@@ -5,10 +5,20 @@
 
 import SwiftUI
 
-/// 設定から開く、同梱している書体のライセンスの一覧
+/// 設定から開く、このアプリの著作権表示と、同梱している書体のライセンスの一覧
 struct FontLicensesView: View {
     var body: some View {
         List {
+            // このアプリ自身の権利を先に書き、ほかの人が作った書体のライセンスと分ける
+            Section {
+                AppCopyrightNotice(text: AppCopyright.allRightsReserved)
+                    .accessibilityIdentifier("fontLicenses.copyright")
+            } header: {
+                Text("Copyright")
+                    .foregroundStyle(Color.textSecondary)
+            }
+            .listRowBackground(Color.surface)
+
             Section {
                 ForEach(FontLicense.allCases) { font in
                     NavigationLink {

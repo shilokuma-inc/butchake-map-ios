@@ -1585,6 +1585,22 @@
         }
       }
     },
+    "The programs, artwork, and text in this app are protected by copyright. They may not be copied, modified, or redistributed without permission." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The programs, artwork, and text in this app are protected by copyright. They may not be copied, modified, or redistributed without permission."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このアプリのプログラム・絵・文章は、著作権で保護されています。許可なく複製・改変・再配布することはできません。"
+          }
+        }
+      }
+    },
     "This Week's Picks" : {
       "localizations" : {
         "en" : {

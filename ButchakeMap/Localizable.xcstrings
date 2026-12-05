@@ -369,6 +369,22 @@
         }
       }
     },
+    "Copyright" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copyright"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "著作権"
+          }
+        }
+      }
+    },
     "Couldn't load the photo." : {
       "localizations" : {
         "en" : {

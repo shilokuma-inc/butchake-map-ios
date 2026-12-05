@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-/// 設定画面（アプリのバージョン・表示言語の案内・書体のライセンス・アカウント削除のモック）
+/// 設定画面（アプリのバージョン・表示言語の案内・書体のライセンス・著作権表示・アカウント削除のモック）
 struct SettingsView: View {
     @State private var isConfirmingDeletion = false
     @State private var isShowingMockNotice = false
@@ -44,8 +44,13 @@ struct SettingsView: View {
                 Text("About This App")
                     .foregroundStyle(Color.textSecondary)
             } footer: {
-                Text("The display language follows your device settings.")
-                    .foregroundStyle(Color.textSecondary)
+                VStack(alignment: .leading, spacing: 16) {
+                    Text("The display language follows your device settings.")
+                        .foregroundStyle(Color.textSecondary)
+                    // 著作権表示は、ライセンスを開かなくても見える場所にも出す
+                    AppCopyrightNotice(text: AppCopyright.notice)
+                        .accessibilityIdentifier("settings.copyright")
+                }
             }
             .listRowBackground(Color.surface)
 
